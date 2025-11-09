@@ -24,3 +24,4 @@ go.work
 shell.nix
 .envrc
 .direnv
+*/target
